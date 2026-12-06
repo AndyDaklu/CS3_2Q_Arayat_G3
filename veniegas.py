@@ -1,3 +1,4 @@
+#Individual Class
 class Expense:
     def __init__(self, title, amount, category, date, payment_method):
         self.title = title
